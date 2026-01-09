@@ -1,0 +1,7 @@
+{
+  "name": "J.A.R.V.I.S. Nexus",
+  "description": "A world-class AI assistant inspired by Jarvis, featuring real-time voice interaction, image generation, and search grounding powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
